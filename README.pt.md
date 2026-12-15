@@ -3,18 +3,20 @@
   <strong>🇧🇷 PT</strong> • <a href="README.md">EN</a>
 </p>
 
+<!-- BANNER -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b132b,100:5f6cff&height=220&section=header&text=Manuela%20Ramos&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Tech%20%7C%20Design%20%7C%20Experi%C3%AAncias%20Digitais&descAlignY=60"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b132b,100:5f6cff&height=220&section=header&text=Manuela%20Ramos&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Tecnologia%20%7C%20Automa%C3%A7%C3%A3o%20%7C%20Desenvolvimento&descAlignY=60"/>
 </p>
 
+<!-- TYPING -->
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=500&size=18&pause=1200&color=ffff&center=true&vCenter=true&width=600&lines=Criando+experi%C3%AAncias+digitais;Front-end+%7C+UX%2FUI;Tecnologia+%2B+Criatividade"/>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=500&size=18&pause=1200&color=5F6CFF&center=true&vCenter=true&width=600&lines=Automation+Technical+Seller+%40+IBM;Desenvolvimento+de+Software+%7C+QA;Tecnologia+%2B+Pessoas+%2B+Prop%C3%B3sito"/>
 </p>
 
-<!-- BOTAO PORTFOLIO -->
+<!-- PORTFOLIO BUTTON -->
 <p align="center">
   <a href="https://manuelalramos.com.br">
-    <img src="https://img.shields.io/badge/✦%20Ver%20meu%20Portfolio-5f6cff?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+    <img src="https://img.shields.io/badge/✦%20Ver%20meu%20Portf%C3%B3lio-5f6cff?style=for-the-badge&logo=googlechrome&logoColor=white"/>
   </a>
 </p>
 
@@ -22,22 +24,23 @@
 
 <h2 align="center">✦ Sobre mim</h2>
 <p align="center">
-🎓 Estudante de ADS na FIAP <br>
+🎓 Estudante de Análise e Desenvolvimento de Sistemas @ FIAP <br>
+🤖 Automation Technical Seller @ IBM <br>
 🎨 Formação em Multimídia <br><br>
-Crio experiências digitais que conectam <br>
-<b>tecnologia, design e experiência do usuário</b>
+Amo construir com código e resolver problemas reais — <br>
+unindo <b>tecnologia, pessoas e propósito</b>
 </p>
 
 ---
 
 <h2 align="center">✦ Tecnologias</h2>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,vscode,figma,git,github&theme=dark"/>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,java,python,mysql,git,github,figma,vscode&theme=dark"/>
 </p>
 
 ---
 
-<h2 align="center">✦ Design & Ferramentas</h2>
+<h2 align="center">✦ Ferramentas de Design</h2>
 <p align="center">
   <img src="https://img.shields.io/badge/Photoshop-0b132b?style=for-the-badge&logo=adobephotoshop&logoColor=31A8FF"/>
   <img src="https://img.shields.io/badge/Illustrator-0b132b?style=for-the-badge&logo=adobeillustrator&logoColor=FF9A00"/>
@@ -46,59 +49,30 @@ Crio experiências digitais que conectam <br>
 </p>
 
 ---
-
-<h2 align="center">✦ Projetos em destaque</h2>
-
-<div align="center">
-
-| Projeto | O que é |
-| ------- | ------- |
-| 🏠 [**Comuta Arquitetura**](https://www.comuta.com.br) | Site institucional feito em Wix com código personalizado |
-| 🧡 [**Instituto Comuta**](https://www.institutocomuta.org.br) | Site do braço social com integração via Velo (JS) |
-| 🤖 [**SoulAi**](https://manuelalramos.github.io/SoulAi_Projeto/) | Avatar inteligente para a plataforma SoulUp (FIAP) |
-| ⚽ [**Grêmio Campo Grande**](https://manuelalramos.github.io/site_gremio_campo_grande/) | Redesign de site + identidade visual de um clube |
-| 🌎 [**GeoAlert**](https://manuelalramos.github.io/GeoAlert_Project_With_Chatbot/) | Alertas climáticos com chatbot em Node-RED + Watson |
-| ✉️ [**Gerador de Assinaturas**](https://manuelalramos.github.io/GERADOR-DE-ASSINATURA-DE-EMAIL-COMUTA/) | Ferramenta interna de assinaturas de e-mail padronizadas |
-
-</div>
-
----
-
-<h2 align="center">✦ GitHub Insights</h2>
+<h2 align="center">✦ Estatísticas do GitHub</h2>
 
 <table align="center">
   <tr>
     <td align="center">
-      <img
-        height="170"
-        src="./profile/stats.svg"
-        alt="GitHub Stats"
-      />
+      <img height="170" src="./profile/stats.svg" alt="GitHub Stats"/>
     </td>
     <td align="center">
-      <img
-        height="170"
-        src="./profile/streak.svg"
-        alt="GitHub Streak"
-      />
+      <img height="170" src="./profile/streak.svg" alt="GitHub Streak"/>
     </td>
   </tr>
 </table>
 
 <p align="center">
-  <img
-    height="180"
-    src="./profile/top-langs.svg"
-    alt="Most Used Languages"
-  />
+  <img height="180" src="./profile/top-langs.svg" alt="Linguagens Mais Usadas"/>
 </p>
 
 ---
 
-<h2 align="center">✦ O que estou fazendo</h2>
+<h2 align="center">✦ No que estou trabalhando</h2>
 <p align="center">
-💻 Desenvolvimento full stack <br>
-📈 Projetos de tecnologia + desing
+🤖 Automação de TI @ IBM <br>
+💻 Projetos de desenvolvimento de software, QA e automação <br>
+📚 Sempre aprendendo algo novo
 </p>
 
 ---
@@ -106,7 +80,7 @@ Crio experiências digitais que conectam <br>
 <h2 align="center">✦ Contato</h2>
 <p align="center">
 <a href="https://manuelalramos.com.br">
-  <img src="https://img.shields.io/badge/Portfolio-0b132b?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Portfólio-0b132b?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 <a href="mailto:contato@manuelalramos.com.br">
   <img src="https://img.shields.io/badge/Email-5f6cff?style=for-the-badge&logo=gmail&logoColor=white"/>
@@ -126,7 +100,7 @@ Crio experiências digitais que conectam <br>
 ---
 
 <p align="center">
-✦ <i>criando experiências digitais com intenção</i>
+✦ <i>construindo com código, design e propósito</i>
 </p>
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:5f6cff,100:0b132b&height=120&section=footer"/>
